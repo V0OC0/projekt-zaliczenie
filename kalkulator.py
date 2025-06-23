@@ -4,4 +4,4 @@ def dzielenie(a, b):
     return a / b
 
 if __name__ == "__main__":
-	print(dzielenie(4,2))
+	print(dzielenie(4,4))
