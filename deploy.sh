@@ -1,10 +1,11 @@
 #!/bin/bash
+
 echo ">>> Buduję aplikację..."
-rm -rf dist build __pycache__ *.spec
 pyinstaller --onefile kalkulator.py
 
 echo ">>> Przenoszę do katalogu deploy/"
 mkdir -p deploy
-cp build/kalkulator deploy/app
+cp dist/kalkulator deploy/  # <- tylko plik binarny, nie katalog build/
 
 echo ">>> Wdrożono aplikację do katalogu deploy/"
+
