@@ -3,3 +3,5 @@ def dzielenie(a, b):
         raise ValueError("Nie można dzielić przez zero")
     return a / b
 
+if __name__ == "__main__":
+	print(dzielenie(4,2))
