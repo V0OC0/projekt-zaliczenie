@@ -3,7 +3,7 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                git credentialsId: 'gitlab-creds', url: 'http://192.168.1.173:8080/root/repo.git'
+                git credentialsId: 'gitlab-creds', url: 'http://192.168.1.30.8929/root/testy-projekt.git'
             }
         }
 	stage('Test & Coverage') {
